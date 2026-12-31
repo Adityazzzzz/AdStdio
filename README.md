@@ -1,167 +1,85 @@
 <div align="center">
-  <br />
-    <a href="https://youtu.be/J6kttoGEiA4" target="_blank">
-      <img src="public/readme/readme-hero.webp" alt="Project Banner">
-    </a>
-  <br />
 
-  <div>
-<img src="https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/-Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
-<img src="https://img.shields.io/badge/-Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white" />
-<img src="https://img.shields.io/badge/-Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  </div>
+# AdMuse
 
-  <h3 align="center">AdMuse | AI Ad Studio</h3>
+### From product photo to campaign-ready creative.
 
-   <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/watch?v=XUkNR-JfHwo" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
-    </div>
+AdMuse is an AI product ad studio that helps founders, small teams, and independent makers turn a product image into a set of polished ad concepts. Start with one photo, guide the creative in plain language, and shape the result for the places you want to use it.
+
 </div>
 
-## 📋 <a name="table">Table of Contents</a>
+<p align="center">
+  <img src="public/thumbnails/thumbnail%20(3).png" alt="AdMuse concept: product photography transformed into several creative perfume ads" width="100%" />
+</p>
 
-1. ✨ [Introduction](#introduction)
-2. ⚙️ [Tech Stack](#tech-stack)
-3. 🔋 [Features](#features)
-4. 🤸 [Quick Start](#quick-start)
-5. 🔗 [Assets](#links)
-6. 🚀 [More](#more)
+<p align="center"><em>One product photo can lead to many creative directions.</em></p>
 
-## 🚨 Tutorial
+---
 
-This repository contains the code corresponding to an in-depth tutorial available on our YouTube channel, <a href="https://youtu.be/J6kttoGEiA4" target="_blank"><b>JavaScript Mastery</b></a>.
+## What AdMuse does
 
-If you prefer visual learning, this is the perfect resource for you. Follow our tutorial to learn how to build projects like these step-by-step in a beginner-friendly manner!
+AdMuse keeps the creative process in one conversation. Upload a product photo and describe the kind of ad you want. The studio reads the product, suggests useful creative angles, and generates multiple image variations. Choose a favorite, then keep refining it with requests such as changing the background or adjusting the scene.
 
-<a href="https://youtu.be/J6kttoGEiA4" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/1736fca5-a031-4854-8c09-bc110e3bc16d" /></a>
+When the image feels right, add a headline, choose a format, and download the result. Your work stays in saved chats, so you can return to an idea and continue from its versions.
 
-## <a name="introduction">✨ Introduction</a>
+## A closer look
 
-AdMuse is an AI ad studio that turns ordinary product photos into professional advertisements. Upload a product image, describe the ad you want, and get up to four different concepts back. Then refine them by chatting: change the background, adjust the lighting, remove unwanted objects and add a headline, with every edit saved as a new version.
+<table>
+  <tr>
+    <td width="50%"><img src="public/thumbnails/thumbnail%20(1).png" alt="A collection of varied product ad concepts across categories" /></td>
+    <td width="50%"><img src="public/thumbnails/thumbnail%20(2).png" alt="A skincare product moving from a simple source photo to a finished creative ad" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Explore different styles</strong><br />Compare creative directions for products and audiences.</td>
+    <td align="center"><strong>Build from the product photo</strong><br />Turn a straightforward image into a considered campaign visual.</td>
+  </tr>
+</table>
 
-Around the image workflow, the project covers accounts, teams, Free, Pro and Team plans with real checkout, and a credit system that never double charges, along with the system design decisions behind each part.
+## How to use it
 
-If you're getting started and need assistance or face any bugs, join our active Discord community with over **50k+** members. It's a place where people help each other out.
+1. **Start a chat.** Upload a clear JPG, PNG, or WebP photo of the product.
+2. **Set a direction.** Describe the mood, setting, audience, or product benefit you want the ad to communicate. You can also start with one of the ideas suggested from the photo.
+3. **Generate variations.** AdMuse creates a small set of distinct ad concepts. Pick the one that feels closest to your goal.
+4. **Refine by asking.** Use the chat actions to edit the image, change its background, or remove an unwanted element. Each result becomes a version you can revisit.
+5. **Finish and export.** Add a headline, select a 1:1, 4:5, or 16:9 format, then download the ad.
 
-<a href="https://discord.com/invite/n6EdbFJ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/618f4872-1e10-42da-8213-1d69e486d02e" /></a>
+## Why it matters
 
-## <a name="tech-stack">⚙️ Tech Stack</a>
+Good product creative often takes a mix of photography, design time, and repeated rounds of feedback. AdMuse makes the first exploration lighter: a small business can try several visual directions before commissioning a full campaign, and a marketer can turn a product photo into starting points for a new brief.
 
-- **[Next.js](https://nextjs.org/)** is a React framework for building full-stack web applications with routing, server rendering and API endpoints in a single project. It powers the AdMuse interface and the server-side logic behind generation and credits.
+The result is a faster path from “we need an ad” to something concrete that a team can evaluate, refine, and share. It is a creative starting point, with the human still choosing what best represents the product and brand.
 
-- **[Cloudinary](https://cld.media/javascriptmastery)** is a media platform for storing, transforming, optimizing and delivering images at scale. In AdMuse it handles uploads, AI generation, every edit and resize, and fast delivery of the results.
+## Useful for
 
-- **[Clerk](https://go.clerk.com/js-mastery)** is an authentication and user management platform with prebuilt UI components. In AdMuse it handles sign-in, teams where people invite each other, and subscription billing for the Free, Pro and Team plans.
+- **Small businesses and makers** testing campaign ideas without a large creative team.
+- **E-commerce teams** creating product-led visuals for multiple placements.
+- **Marketers and designers** exploring art direction before a photoshoot or production brief.
+- **Students and builders** learning how an AI product can combine image generation, chat, saved work, billing, and reliable background jobs.
 
-- **[Prisma](https://www.prisma.io/)** is a TypeScript ORM that gives type-safe access to a database through a generated client. In AdMuse it connects to Prisma Postgres to store chats, images and credits, with a database that enforces your rules.
+## What makes the studio different
 
-- **[Tailwind CSS](https://tailwindcss.com/)** is a utility-first CSS framework for styling interfaces directly in markup. It is used to style the AdMuse interface.
+- **A conversation is the editor.** Creative changes happen through clear requests and focused actions, not a crowded canvas of controls.
+- **The product stays central.** Photo insight helps directions account for what is actually in the uploaded image.
+- **Versions keep context.** Original concepts and later edits remain connected in the chat.
+- **Formats are built in.** Prepare square, portrait, and landscape exports from the selected ad.
+- **Usage is visible.** Free and Pro plans communicate generation limits, and paid work is tracked so retries do not silently charge twice.
 
-- **[TypeScript](https://www.typescriptlang.org/)** is a typed superset of JavaScript that catches errors at compile time. It types the whole AdMuse codebase.
+## Ideas for what comes next
 
-## <a name="features">🔋 Features</a>
+These are directions to explore, not promises about the current product:
 
-👉 **Product Photo to Ad**: Upload a product image, describe the ad you want, and generate it with AI.
+- **Brand-aware creative:** let people provide approved colors, tone, and product claims so generated concepts stay closer to their identity.
+- **Campaign sets:** create a coordinated family of ads with different messages and placements while keeping a consistent look.
+- **Creative feedback:** help compare concepts against a brief and explain the differences in composition, mood, and message.
+- **More export targets:** add additional aspect ratios and placement-specific safe areas as real customer needs emerge.
+- **Accessibility checks:** flag low contrast, small text, or missing alt descriptions before an ad is downloaded.
 
-👉 **Multiple Concepts**: Get up to four different ad concepts at once and pick the strongest one.
+## Built with care
 
-👉 **Chat-Based Editing**: Change backgrounds, adjust lighting, remove objects and add headlines by chatting.
+AdMuse is also a teaching project about building AI products and designing dependable systems. It treats generated images as real assets, preserves edit history, scopes saved work to its owner, validates requests at boundaries, and tracks generation costs in transactions. The goal is to make the creative experience approachable while keeping the machinery behind it understandable and accountable.
 
-👉 **Version History**: Every edit is saved as a new version, so you can always go back.
+<p align="center">
+  <img src="public/thumbnails/thumbnail%20(4).png" alt="AdMuse product ad showcase across beauty, electronics, and gaming" width="100%" />
+</p>
 
-👉 **Resize and Download**: Resize your ads for any platform and download the final results.
-
-👉 **Authentication**: Sign-in and accounts so every chat and image has an owner.
-
-👉 **Teams**: Invite others to your organization and work in the same chats.
-
-👉 **Plans and Checkout**: Free, Pro and Team plans with real subscription checkout.
-
-👉 **Safe Credits**: A credit system that can't double charge on double clicks, retries or concurrent requests.
-
-And many more, including code architecture and reusability.
-
-## <a name="quick-start">🤸 Quick Start</a>
-
-Follow these steps to set up the project locally on your machine.
-
-**Prerequisites**
-
-Make sure you have the following installed on your machine:
-
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en)
-- [npm](https://www.npmjs.com/) (Node Package Manager)
-
-**Cloning the Repository**
-
-```bash
-git clone 
-```
-
-**Installation**
-
-Install the project dependencies using npm:
-
-```bash
-npm install
-```
-
-**Set Up Environment Variables**
-
-Create a new file named `.env` in the root of your project and add the following content:
-
-```env
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-NEXT_PUBLIC_CLERK_SIGN_IN_FALLBACK_REDIRECT_URL=/
-NEXT_PUBLIC_CLERK_SIGN_UP_FALLBACK_REDIRECT_URL=/
-
-# Clerk
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
-NEXT_PUBLIC_CLERK_PRO_PLAN_ID=
-NEXT_PUBLIC_CLERK_TEAM_PLAN_ID=
-
-# Database
-DATABASE_URL=
-SEED_USER_ID=
-
-# Cloudinary
-CLOUDINARY_CLOUD_NAME=
-CLOUDINARY_API_KEY=
-CLOUDINARY_API_SECRET=
-CLOUDINARY_URL=
-```
-
-Replace the placeholder values with your real credentials. You can get these by signing up at: [**Cloudinary**](https://cld.media/javascriptmastery), [**Clerk**](https://go.clerk.com/js-mastery) and [**Prisma**](https://www.prisma.io/).
-
-**Running the Project**
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the project.
-
-## <a name="links">🔗 Assets</a>
-
-Assets and snippets used in the project can be found in the **[video kit](https://jsmastery.com/video-kit/40132ff2-4ab8-47a7-9539-70ead4013821)**.
-
-<a href="https://jsmastery.com/video-kit/40132ff2-4ab8-47a7-9539-70ead4013821" target="_blank">
-  <img src="public/readme/readme-videokit.webp" alt="Video Kit Banner">
-</a>
-
-## <a name="more">🚀 More</a>
-
-**Advance your skills with our Pro Course**
-
-Enjoyed creating this project? Dive deeper into our PRO courses for a richer learning adventure. They're packed with
-detailed explanations, cool features, and exercises to boost your skills. Give it a go!
-
-<a href="https://jsmastery.com/course/agentic-engineering-course" target="_blank">
-  <img src="public/readme/readme-jsmpro.webp" alt="Project Banner">
-</a>
+<p align="center"><strong>Make the first idea. Find the direction worth taking further.</strong></p>
